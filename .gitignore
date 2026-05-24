@@ -1,0 +1,25 @@
+# Build outputs
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary debug logs
+debug_stdout.txt
+debug_stderr.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
